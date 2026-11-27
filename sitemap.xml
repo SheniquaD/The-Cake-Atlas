@@ -1,0 +1,28 @@
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <url>
+        <loc>https://YOUR-DOMAIN.com/index.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-DOMAIN.com/explore.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-DOMAIN.com/stories.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-DOMAIN.com/recipes.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-DOMAIN.com/ingredients.html</loc>
+    </url>
+
+    <url>
+        <loc>https://YOUR-DOMAIN.com/contact.html</loc>
+    </url>
+
+</urlset>
